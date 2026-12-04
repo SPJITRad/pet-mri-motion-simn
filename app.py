@@ -267,5 +267,9 @@ with c_cta:
         "https://www.linkedin.com/in/simipaxlealjaiwant",
         use_container_width=True,
     )
-    
+    st.link_button(
+        "📌 Reference",
+        "https://www.linkedin.com/in/simipaxlealjaiwant",
+        use_container_width=True,
+    )
     
