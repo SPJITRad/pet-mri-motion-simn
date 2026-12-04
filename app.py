@@ -1,12 +1,3 @@
-import io
-import os
-import tempfile
-from docx import Document
-import pythoncom
-
-import win32com.client as win32
-
-
 import time
 import numpy as np
 import pandas as pd
@@ -276,53 +267,10 @@ with c_cta:
         "https://www.linkedin.com/in/simipaxlealjaiwant",
         use_container_width=True,
     )
-    
-# Example list of text files to attach
-txt_files = ["batch1.txt", "batch2.txt"]
-
-if st.button("Generate Document with References"):
-  with tempfile.TemporaryDirectory() as tmpdir:
-    base_path = os.path.join(tmpdir, "base.docx")
-    final_path = os.path.join(tmpdir, "generated_report.docx")
-
-    # 1. Create base document with python-docx
-    doc = Document()
-    doc.add_heading("Project Report", level=1)
-    doc.add_paragraph("Main report content goes here.")
-    doc.add_heading("Reference", level=1)
-    doc.save(base_path)
-
-    # 2. Embed .txt files as clickable icons via Word COM automation
-    pythoncom.CoInitialize()
-    word = win32.gencache.EnsureDispatch("Word.Application")
-    word.Visible = False
-    wdoc = word.Documents.Open(base_path)
-
-    # Move cursor to the end (under "Reference")
-    selection = word.Selection
-    selection.EndKey(Unit=6)  # wdStory
-
-    for file_path in txt_files:
-      abs_path = os.path.abspath(file_path)
-      selection.InlineShapes.AddOLEObject(
-          FileName=abs_path,
-          LinkToFile=False,
-          DisplayAsIcon=True,
-          IconLabel=os.path.basename(file_path),
-      )
-      selection.TypeParagraph()
-
-    wdoc.SaveAs(final_path)
-    wdoc.Close()
-    word.Quit()
-
-    # 3. Load final file into memory for download
-    with open(final_path, "rb") as f:
-      doc_bytes = f.read()
-
-  st.download_button(
-      label="Download generated_report.docx",
-      data=doc_bytes,
-      file_name="generated_report.docx",
-      mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-  )
+    st.download_button(
+        "↗️ References",
+        data=telemetry_df.to_csv(index=False).encode("utf-8"),
+        file_name="NCISRT_2026_PET_MRI_Telemetry.csv",
+        mime="text/csv",
+        use_container_width=True,
+    )
