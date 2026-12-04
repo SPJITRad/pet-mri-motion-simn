@@ -1,6 +1,12 @@
 import io
-import zipfile
+import os
+import tempfile
 from docx import Document
+import pythoncom
+
+import win32com.client as win32
+
+
 import time
 import numpy as np
 import pandas as pd
@@ -271,31 +277,52 @@ with c_cta:
         use_container_width=True,
     )
     
-txt_files = {"batch1.txt": "Reference 1 content", "batch2.txt": "Reference 2 content"}
+# Example list of text files to attach
+txt_files = ["batch1.txt", "batch2.txt"]
 
-if st.button("Prepare Reference Package"):
-  # 1. Generate the Word document
-  doc = Document()
-  doc.add_heading("Project Report", level=1)
-  doc.add_heading("Reference", level=1)
-  for filename in txt_files.keys():
-    doc.add_paragraph(f"Attached in archive: {filename}", style="List Bullet")
+if st.button("Generate Document with References"):
+  with tempfile.TemporaryDirectory() as tmpdir:
+    base_path = os.path.join(tmpdir, "base.docx")
+    final_path = os.path.join(tmpdir, "generated_report.docx")
 
-  doc_buffer = io.BytesIO()
-  doc.save(doc_buffer)
-  doc_buffer.seek(0)
+    # 1. Create base document with python-docx
+    doc = Document()
+    doc.add_heading("Project Report", level=1)
+    doc.add_paragraph("Main report content goes here.")
+    doc.add_heading("Reference", level=1)
+    doc.save(base_path)
 
-  # 2. Bundle Word doc + .txt files into a ZIP
-  zip_buffer = io.BytesIO()
-  with zipfile.ZipFile(zip_buffer, "w", zipfile.ZIP_DEFLATED) as zf:
-    zf.writestr("generated_report.docx", doc_buffer.getvalue())
-    for filename, content in txt_files.items():
-      zf.writestr(f"Reference/{filename}", content)
-  zip_buffer.seek(0)
+    # 2. Embed .txt files as clickable icons via Word COM automation
+    pythoncom.CoInitialize()
+    word = win32.gencache.EnsureDispatch("Word.Application")
+    word.Visible = False
+    wdoc = word.Documents.Open(base_path)
+
+    # Move cursor to the end (under "Reference")
+    selection = word.Selection
+    selection.EndKey(Unit=6)  # wdStory
+
+    for file_path in txt_files:
+      abs_path = os.path.abspath(file_path)
+      selection.InlineShapes.AddOLEObject(
+          FileName=abs_path,
+          LinkToFile=False,
+          DisplayAsIcon=True,
+          IconLabel=os.path.basename(file_path),
+      )
+      selection.TypeParagraph()
+
+    wdoc.SaveAs(final_path)
+    wdoc.Close()
+    word.Quit()
+
+    # 3. Load final file into memory for download
+    with open(final_path, "rb") as f:
+      doc_bytes = f.read()
 
   st.download_button(
-      label="Download Report & References (.zip)",
-      data=zip_buffer,
-      file_name="report_with_references.zip",
-      mime="application/zip",
+      label="Download generated_report.docx",
+      data=doc_bytes,
+      file_name="generated_report.docx",
+      mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
   )
