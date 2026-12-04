@@ -267,3 +267,10 @@ with c_cta:
         "https://www.linkedin.com/in/simipaxlealjaiwant",
         use_container_width=True,
     )
+    st.download_button(
+        "↗️ References",
+        data=telemetry_df.to_csv(index=False).encode("utf-8"),
+        file_name="NCISRT_2026_PET_MRI_Telemetry.csv",
+        mime="text/csv",
+        use_container_width=True,
+    )
