@@ -1,0 +1,7592 @@
+{
+ "uids": [
+  "34846555",
+  "21189415",
+  "25963225",
+  "18218538",
+  "25841276",
+  "18396177",
+  "12095547",
+  "19926910",
+  "23287577",
+  "25461331",
+  "25572092",
+  "28800546",
+  "28905393",
+  "25952740",
+  "25908830",
+  "22743250",
+  "26133621",
+  "24694156",
+  "28576170",
+  "29523630",
+  "29115689",
+  "29565357",
+  "32076662",
+  "32755163",
+  "17969013",
+  "29035212",
+  "30106719",
+  "32506658",
+  "30716034",
+  "32244230",
+  "34242163",
+  "38107622",
+  "30954852",
+  "33246982",
+  "28055827",
+  "22080447",
+  "22570274",
+  "23144848",
+  "22213578",
+  "32144848",
+  "24790220",
+  "22879079",
+  "18376410",
+  "17089851",
+  "25630632",
+  "34096095",
+  "35344592",
+  "29371404",
+  "42458316",
+  "37467726",
+  "30526350",
+  "33509370",
+  "31254036",
+  "41058739",
+  "39016450",
+  "18513176"
+ ],
+ "34846555": {
+  "uid": "34846555",
+  "pubdate": "2022 Mar",
+  "epubdate": "2021 Nov 30",
+  "source": "Clin Neuroradiol",
+  "authors": [
+   {
+    "name": "Bash S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Johnson B",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gibbs W",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhang T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Shankaranarayanan A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Tanenbaum LN",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Tanenbaum LN",
+  "title": "Deep Learning Image Processing Enables 40% Faster Spinal MR Scans Which Match or Exceed Quality of Standard of Care : A Prospective Multicenter Multireader Study.",
+  "sorttitle": "deep learning image processing enables 40 faster spinal mr scans which match or exceed quality of standard of care a prospective multicenter multireader study",
+  "volume": "32",
+  "issue": "1",
+  "pages": "197-203",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "101526693",
+  "issn": "1869-1439",
+  "essn": "1869-1447",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "34846555"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC8894206"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC8894206;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1007/s00062-021-01121-2"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "10.1007/s00062-021-01121-2"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2021/04/10 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2021/11/03 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2021/12/01 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2022/03/08 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2021/11/30 12:27"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2021/11/30 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 22,
+  "fulljournalname": "Clinical neuroradiology",
+  "elocationid": "doi: 10.1007/s00062-021-01121-2",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2022/03/01 00:00",
+  "sortfirstauthor": "Bash S",
+  "vernaculartitle": ""
+ },
+ "21189415": {
+  "uid": "21189415",
+  "pubdate": "2011 Jan",
+  "epubdate": "",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Catana C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Benner T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "van der Kouwe A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Byars L",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hamm M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Chonde DB",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Michel CJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "El Fakhri G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schmand M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sorensen AG",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Sorensen AG",
+  "title": "MRI-assisted PET motion correction for neurologic studies in an integrated MR-PET scanner.",
+  "sorttitle": "mri assisted pet motion correction for neurologic studies in an integrated mr pet scanner",
+  "volume": "52",
+  "issue": "1",
+  "pages": "154-61",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "21189415"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS299948"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC3125596"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC3125596;manuscript-id: NIHMS299948;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.110.079343"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "52/1/154"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2010/12/30 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2010/12/30 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2011/02/03 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2011/06/29 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 18,
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.110.079343",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2011/01/01 00:00",
+  "sortfirstauthor": "Catana C",
+  "vernaculartitle": ""
+ },
+ "25963225": {
+  "uid": "25963225",
+  "pubdate": "2015 Jul",
+  "epubdate": "2015 May 9",
+  "source": "J Am Coll Radiol",
+  "authors": [
+   {
+    "name": "Andre JB",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Bresnahan BW",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Mossa-Basha M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hoff MN",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Smith CP",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Anzai Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Cohen WA",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Cohen WA",
+  "title": "Toward Quantifying the Prevalence, Severity, and Cost Associated With Patient Motion During Clinical MR Examinations.",
+  "sorttitle": "toward quantifying the prevalence severity and cost associated with patient motion during clinical mr examinations",
+  "volume": "12",
+  "issue": "7",
+  "pages": "689-95",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "101190326",
+  "issn": "1546-1440",
+  "essn": "1558-349X",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "25963225"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1016/j.jacr.2015.03.007"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S1546-1440(15)00144-1"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2014/12/17 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2015/03/04 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2015/05/13 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2015/05/13 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2016/05/03 06:00"
+   }
+  ],
+  "references": [
+   {
+    "refsource": "J Am Coll Radiol. 2016 Mar;13(3):235. doi: 10.1016/j.jacr.2015.10.026.",
+    "reftype": "Comment in",
+    "pmid": 26747721,
+    "note": ""
+   }
+  ],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Journal of the American College of Radiology : JACR",
+  "elocationid": "doi: 10.1016/j.jacr.2015.03.007",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2015/07/01 00:00",
+  "sortfirstauthor": "Andre JB",
+  "vernaculartitle": ""
+ },
+ "18218538": {
+  "uid": "18218538",
+  "pubdate": "1994",
+  "epubdate": "",
+  "source": "IEEE Trans Med Imaging",
+  "authors": [
+   {
+    "name": "Hudson HM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Larkin RS",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Larkin RS",
+  "title": "Accelerated image reconstruction using ordered subsets of projection data.",
+  "sorttitle": "accelerated image reconstruction using ordered subsets of projection data",
+  "volume": "13",
+  "issue": "4",
+  "pages": "601-9",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8310780",
+  "issn": "0278-0062",
+  "essn": "",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "18218538"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1109/42.363108"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "1994/01/01 00:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "1994/01/01 00:01"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "1994/01/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "IEEE transactions on medical imaging",
+  "elocationid": "",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "1994/01/01 00:00",
+  "sortfirstauthor": "Hudson HM",
+  "vernaculartitle": ""
+ },
+ "25841276": {
+  "uid": "25841276",
+  "pubdate": "2015 May",
+  "epubdate": "",
+  "source": "Semin Nucl Med",
+  "authors": [
+   {
+    "name": "Catana C",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Catana C",
+  "title": "Motion correction options in PET/MRI.",
+  "sorttitle": "motion correction options in pet mri",
+  "volume": "45",
+  "issue": "3",
+  "pages": "212-23",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "1264464",
+  "issn": "0001-2998",
+  "essn": "1558-4623",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "25841276"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS703565"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC4487884"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC4487884;manuscript-id: NIHMS703565;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1053/j.semnuclmed.2015.01.001"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S0001-2998(15)00002-1"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2015/04/06 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2015/04/07 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2016/03/25 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2015/11/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 97,
+  "fulljournalname": "Seminars in nuclear medicine",
+  "elocationid": "doi: 10.1053/j.semnuclmed.2015.01.001",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2015/05/01 00:00",
+  "sortfirstauthor": "Catana C",
+  "vernaculartitle": ""
+ },
+ "18396177": {
+  "uid": "18396177",
+  "pubdate": "2008 May",
+  "epubdate": "",
+  "source": "Semin Nucl Med",
+  "authors": [
+   {
+    "name": "Nehmeh SA",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Erdi YE",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Erdi YE",
+  "title": "Respiratory motion in positron emission tomography/computed tomography: a review.",
+  "sorttitle": "respiratory motion in positron emission tomography computed tomography a review",
+  "volume": "38",
+  "issue": "3",
+  "pages": "167-76",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "1264464",
+  "issn": "0001-2998",
+  "essn": "",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "18396177"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1053/j.semnuclmed.2008.01.002"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S0001-2998(08)00021-4"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2008/04/09 09:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2008/07/17 09:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2008/04/09 09:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Seminars in nuclear medicine",
+  "elocationid": "doi: 10.1053/j.semnuclmed.2008.01.002",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2008/05/01 00:00",
+  "sortfirstauthor": "Nehmeh SA",
+  "vernaculartitle": ""
+ },
+ "12095547": {
+  "uid": "12095547",
+  "pubdate": "2002 Jul 15",
+  "epubdate": "",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "authors": [
+   {
+    "name": "Seppenwoolde Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Shirato H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kitamura K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Shimizu S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "van Herk M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lebesque JV",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Miyasaka K",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Miyasaka K",
+  "title": "Precise and real-time measurement of 3D tumor motion in lung due to breathing and heartbeat, measured during radiotherapy.",
+  "sorttitle": "precise and real time measurement of 3d tumor motion in lung due to breathing and heartbeat measured during radiotherapy",
+  "volume": "53",
+  "issue": "4",
+  "pages": "822-34",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "7603616",
+  "issn": "0360-3016",
+  "essn": "",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "12095547"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1016/s0360-3016(02)02803-1"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S0360301602028031"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2002/07/04 10:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2002/08/10 10:01"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2002/07/04 10:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "International journal of radiation oncology, biology, physics",
+  "elocationid": "",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2002/07/15 00:00",
+  "sortfirstauthor": "Seppenwoolde Y",
+  "vernaculartitle": ""
+ },
+ "19926910": {
+  "uid": "19926910",
+  "pubdate": "2009 Dec 21",
+  "epubdate": "2009 Nov 20",
+  "source": "Phys Med Biol",
+  "authors": [
+   {
+    "name": "Liu C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Pierce LA 2nd",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Alessio AM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kinahan PE",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Kinahan PE",
+  "title": "The impact of respiratory motion on tumor quantification and delineation in static PET/CT imaging.",
+  "sorttitle": "impact of respiratory motion on tumor quantification and delineation in static pet ct imaging",
+  "volume": "54",
+  "issue": "24",
+  "pages": "7345-62",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0401220",
+  "issn": "0031-9155",
+  "essn": "1361-6560",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "19926910"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS207140"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC2895622"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC2895622;manuscript-id: NIHMS207140;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1088/0031-9155/54/24/007"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S0031-9155(09)20374-5"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2009/11/21 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2009/11/21 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2010/02/19 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2010/12/21 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 43,
+  "fulljournalname": "Physics in medicine and biology",
+  "elocationid": "doi: 10.1088/0031-9155/54/24/007",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2009/12/21 00:00",
+  "sortfirstauthor": "Liu C",
+  "vernaculartitle": ""
+ },
+ "23287577": {
+  "uid": "23287577",
+  "pubdate": "2013 Mar",
+  "epubdate": "2013 Jan 3",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Würslin C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schmidt H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Martirosian P",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Brendle C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Boss A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schwenzer NF",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Stegger L",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Stegger L",
+  "title": "Respiratory motion correction in oncologic PET using T1-weighted MR imaging on a simultaneous whole-body PET/MR system.",
+  "sorttitle": "respiratory motion correction in oncologic pet using t1 weighted mr imaging on a simultaneous whole body pet mr system",
+  "volume": "54",
+  "issue": "3",
+  "pages": "464-71",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "23287577"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.112.105296"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.112.105296"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2013/01/05 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2013/01/05 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2013/04/25 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.112.105296",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2013/03/01 00:00",
+  "sortfirstauthor": "Würslin C",
+  "vernaculartitle": ""
+ },
+ "25461331": {
+  "uid": "25461331",
+  "pubdate": "2015 Jan",
+  "epubdate": "2014 Sep 30",
+  "source": "Med Image Anal",
+  "authors": [
+   {
+    "name": "Grimm R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Fürst S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Souvatzoglou M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Forman C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hutter J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Dregely I",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ziegler SI",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kiefer B",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hornegger J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Block KT",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Nekolla SG",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Nekolla SG",
+  "title": "Self-gated MRI motion modeling for respiratory motion compensation in integrated PET/MRI.",
+  "sorttitle": "self gated mri motion modeling for respiratory motion compensation in integrated pet mri",
+  "volume": "19",
+  "issue": "1",
+  "pages": "110-20",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "9713490",
+  "issn": "1361-8415",
+  "essn": "1361-8423",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "25461331"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1016/j.media.2014.08.003"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S1361-8415(14)00137-6"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2014/05/31 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2014/08/27 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2014/08/30 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2014/12/03 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2014/12/03 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2015/08/25 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Medical image analysis",
+  "elocationid": "doi: 10.1016/j.media.2014.08.003",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2015/01/01 00:00",
+  "sortfirstauthor": "Grimm R",
+  "vernaculartitle": ""
+ },
+ "25572092": {
+  "uid": "25572092",
+  "pubdate": "2015 Feb",
+  "epubdate": "2015 Jan 8",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Fürst S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Grimm R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hong I",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Souvatzoglou M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Casey ME",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schwaiger M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Nekolla SG",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ziegler SI",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Ziegler SI",
+  "title": "Motion correction strategies for integrated PET/MR.",
+  "sorttitle": "motion correction strategies for integrated pet mr",
+  "volume": "56",
+  "issue": "2",
+  "pages": "261-9",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "25572092"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.114.146787"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.114.146787"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2015/01/10 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2015/01/13 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2015/03/31 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.114.146787",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2015/02/01 00:00",
+  "sortfirstauthor": "Fürst S",
+  "vernaculartitle": ""
+ },
+ "28800546": {
+  "uid": "28800546",
+  "pubdate": "2017 Dec",
+  "epubdate": "2017 Aug 3",
+  "source": "Med Image Anal",
+  "authors": [
+   {
+    "name": "Küstner T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schwartz M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Martirosian P",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gatidis S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Seith F",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gilliam C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Blu T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Fayad H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Visvikis D",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schick F",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Yang B",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schmidt H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schwenzer NF",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Schwenzer NF",
+  "title": "MR-based respiratory and cardiac motion correction for PET imaging.",
+  "sorttitle": "mr based respiratory and cardiac motion correction for pet imaging",
+  "volume": "42",
+  "issue": "",
+  "pages": "129-144",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "9713490",
+  "issn": "1361-8415",
+  "essn": "1361-8423",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "28800546"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1016/j.media.2017.08.002"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S1361-8415(17)30124-X"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2017/01/23 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2017/07/18 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2017/08/01 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2017/08/12 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2018/07/10 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2017/08/12 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Medical image analysis",
+  "elocationid": "doi: 10.1016/j.media.2017.08.002",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2017/12/01 00:00",
+  "sortfirstauthor": "Küstner T",
+  "vernaculartitle": ""
+ },
+ "28905393": {
+  "uid": "28905393",
+  "pubdate": "2017 Dec",
+  "epubdate": "2017 Oct 23",
+  "source": "Med Phys",
+  "authors": [
+   {
+    "name": "Gillman A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Smith J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Thomas P",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rose S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Dowson N",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Dowson N",
+  "title": "PET motion correction in context of integrated PET/MR: Current techniques, limitations, and future projections.",
+  "sorttitle": "pet motion correction in context of integrated pet mr current techniques limitations and future projections",
+  "volume": "44",
+  "issue": "12",
+  "pages": "e430-e445",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0425746",
+  "issn": "0094-2405",
+  "essn": "2473-4209",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "28905393"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/mp.12577"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2017/02/08 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2017/06/23 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2017/08/21 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2017/09/15 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2018/07/25 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2017/09/15 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Medical physics",
+  "elocationid": "doi: 10.1002/mp.12577",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2017/12/01 00:00",
+  "sortfirstauthor": "Gillman A",
+  "vernaculartitle": ""
+ },
+ "25952740": {
+  "uid": "25952740",
+  "pubdate": "2015 Jun",
+  "epubdate": "2015 May 7",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Manber R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Thielemans K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hutton BF",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Barnes A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ourselin S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Arridge S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "O'Meara C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wan S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Atkinson D",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Atkinson D",
+  "title": "Practical PET Respiratory Motion Correction in Clinical PET/MR.",
+  "sorttitle": "practical pet respiratory motion correction in clinical pet mr",
+  "volume": "56",
+  "issue": "6",
+  "pages": "890-6",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "25952740"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.114.151779"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.114.151779"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2015/01/13 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2015/04/02 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2015/05/09 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2015/05/09 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2015/08/19 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.114.151779",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2015/06/01 00:00",
+  "sortfirstauthor": "Manber R",
+  "vernaculartitle": ""
+ },
+ "25908830": {
+  "uid": "25908830",
+  "pubdate": "2015 Jun",
+  "epubdate": "2015 Apr 23",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Fayad H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schmidt H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wuerslin C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Visvikis D",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Visvikis D",
+  "title": "Reconstruction-Incorporated Respiratory Motion Correction in Clinical Simultaneous PET/MR Imaging for Oncology Applications.",
+  "sorttitle": "reconstruction incorporated respiratory motion correction in clinical simultaneous pet mr imaging for oncology applications",
+  "volume": "56",
+  "issue": "6",
+  "pages": "884-9",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "25908830"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.114.153007"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.114.153007"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2014/12/15 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2015/04/02 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2015/04/25 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2015/04/25 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2015/08/19 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.114.153007",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2015/06/01 00:00",
+  "sortfirstauthor": "Fayad H",
+  "vernaculartitle": ""
+ },
+ "22743250": {
+  "uid": "22743250",
+  "pubdate": "2012 Aug",
+  "epubdate": "2012 Jun 28",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Chun SY",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Reese TG",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ouyang J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Guerin B",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Catana C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhu X",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Alpert NM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "El Fakhri G",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "El Fakhri G",
+  "title": "MRI-based nonrigid motion correction in simultaneous PET/MRI.",
+  "sorttitle": "mri based nonrigid motion correction in simultaneous pet mri",
+  "volume": "53",
+  "issue": "8",
+  "pages": "1284-91",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "22743250"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS572132"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC4077320"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC4077320;manuscript-id: NIHMS572132;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.111.092353"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.111.092353"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2012/06/30 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2012/06/30 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2012/10/17 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2014/07/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 34,
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.111.092353",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2012/08/01 00:00",
+  "sortfirstauthor": "Chun SY",
+  "vernaculartitle": ""
+ },
+ "26133621": {
+  "uid": "26133621",
+  "pubdate": "2015 Jul",
+  "epubdate": "",
+  "source": "Med Phys",
+  "authors": [
+   {
+    "name": "Dutta J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Huang C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Li Q",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "El Fakhri G",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "El Fakhri G",
+  "title": "Pulmonary imaging using respiratory motion compensated simultaneous PET/MR.",
+  "sorttitle": "pulmonary imaging using respiratory motion compensated simultaneous pet mr",
+  "volume": "42",
+  "issue": "7",
+  "pages": "4227-40",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0425746",
+  "issn": "0094-2405",
+  "essn": "2473-4209",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't",
+   "Validation Study"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "26133621"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC4474958"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC4474958;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1118/1.4921616"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2015/07/03 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2015/07/03 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2016/03/29 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2015/06/17 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 81,
+  "fulljournalname": "Medical physics",
+  "elocationid": "doi: 10.1118/1.4921616",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2015/07/01 00:00",
+  "sortfirstauthor": "Dutta J",
+  "vernaculartitle": ""
+ },
+ "24694156": {
+  "uid": "24694156",
+  "pubdate": "2014 Apr",
+  "epubdate": "",
+  "source": "Med Phys",
+  "authors": [
+   {
+    "name": "Petibon Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Huang C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ouyang J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Reese TG",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Li Q",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Syrkina A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Chen YL",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "El Fakhri G",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "El Fakhri G",
+  "title": "Relative role of motion and PSF compensation in whole-body oncologic PET-MR imaging.",
+  "sorttitle": "relative role of motion and psf compensation in whole body oncologic pet mr imaging",
+  "volume": "41",
+  "issue": "4",
+  "pages": "042503",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0425746",
+  "issn": "0094-2405",
+  "essn": "2473-4209",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "24694156"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC3971824"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC3971824;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1118/1.4868458"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2014/04/04 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2014/04/04 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2014/12/15 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2015/04/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 42,
+  "fulljournalname": "Medical physics",
+  "elocationid": "doi: 10.1118/1.4868458",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2014/04/01 00:00",
+  "sortfirstauthor": "Petibon Y",
+  "vernaculartitle": ""
+ },
+ "28576170": {
+  "uid": "28576170",
+  "pubdate": "2017 Jul",
+  "epubdate": "",
+  "source": "PET Clin",
+  "authors": [
+   {
+    "name": "Rakvongthai Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "El Fakhri G",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "El Fakhri G",
+  "title": "Magnetic Resonance-based Motion Correction for Quantitative PET in Simultaneous PET-MR Imaging.",
+  "sorttitle": "magnetic resonance based motion correction for quantitative pet in simultaneous pet mr imaging",
+  "volume": "12",
+  "issue": "3",
+  "pages": "321-327",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "101260152",
+  "issn": "1556-8598",
+  "essn": "1879-9809",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "28576170"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS1007271"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC6452624"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC6452624;manuscript-id: NIHMS1007271;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1016/j.cpet.2017.02.004"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S1556-8598(17)30017-2"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2017/06/04 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2017/06/04 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2018/04/07 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2019/04/08 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 39,
+  "fulljournalname": "PET clinics",
+  "elocationid": "doi: 10.1016/j.cpet.2017.02.004",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2017/07/01 00:00",
+  "sortfirstauthor": "Rakvongthai Y",
+  "vernaculartitle": ""
+ },
+ "29523630": {
+  "uid": "29523630",
+  "pubdate": "2018 Sep",
+  "epubdate": "2018 Mar 9",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Manber R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Thielemans K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hutton BF",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wan S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Fraioli F",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Barnes A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ourselin S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Arridge S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Atkinson D",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Atkinson D",
+  "title": "Clinical Impact of Respiratory Motion Correction in Simultaneous PET/MR, Using a Joint PET/MR Predictive Motion Model.",
+  "sorttitle": "clinical impact of respiratory motion correction in simultaneous pet mr using a joint pet mr predictive motion model",
+  "volume": "59",
+  "issue": "9",
+  "pages": "1467-1473",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "29523630"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC6126439"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC6126439;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.117.191460"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.117.191460"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2017/09/10 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2018/01/08 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2018/03/11 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2019/07/10 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2018/03/11 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2019/03/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 20,
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.117.191460",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2018/09/01 00:00",
+  "sortfirstauthor": "Manber R",
+  "vernaculartitle": ""
+ },
+ "29115689": {
+  "uid": "29115689",
+  "pubdate": "2018 Jun",
+  "epubdate": "2017 Nov 8",
+  "source": "Magn Reson Med",
+  "authors": [
+   {
+    "name": "Hammernik K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Klatzer T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kobler E",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Recht MP",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sodickson DK",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Pock T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Knoll F",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Knoll F",
+  "title": "Learning a variational network for reconstruction of accelerated MRI data.",
+  "sorttitle": "learning a variational network for reconstruction of accelerated mri data",
+  "volume": "79",
+  "issue": "6",
+  "pages": "3055-3071",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8505245",
+  "issn": "0740-3194",
+  "essn": "1522-2594",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "29115689"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS928633"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC5902683"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC5902683;manuscript-id: NIHMS928633;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/mrm.26977"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2017/03/30 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2017/09/19 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2017/09/27 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2017/11/09 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2019/07/16 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2017/11/09 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2019/06/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 55,
+  "fulljournalname": "Magnetic resonance in medicine",
+  "elocationid": "doi: 10.1002/mrm.26977",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2018/06/01 00:00",
+  "sortfirstauthor": "Hammernik K",
+  "vernaculartitle": ""
+ },
+ "29565357": {
+  "uid": "29565357",
+  "pubdate": "2018 Mar 21",
+  "epubdate": "",
+  "source": "Nature",
+  "authors": [
+   {
+    "name": "Zhu B",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Liu JZ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Cauley SF",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rosen BR",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rosen MS",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Rosen MS",
+  "title": "Image reconstruction by domain-transform manifold learning.",
+  "sorttitle": "image reconstruction by domain transform manifold learning",
+  "volume": "555",
+  "issue": "7697",
+  "pages": "487-492",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0410462",
+  "issn": "0028-0836",
+  "essn": "1476-4687",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "29565357"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1038/nature25988"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "nature25988"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2017/04/12 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2018/01/23 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2018/03/23 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2018/03/23 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2018/08/09 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Nature",
+  "elocationid": "doi: 10.1038/nature25988",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2018/03/21 00:00",
+  "sortfirstauthor": "Zhu B",
+  "vernaculartitle": ""
+ },
+ "32076662": {
+  "uid": "32076662",
+  "pubdate": "2020 Jan 29",
+  "epubdate": "2020 Jan 29",
+  "source": "Radiol Artif Intell",
+  "authors": [
+   {
+    "name": "Knoll F",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zbontar J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sriram A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Muckley MJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Bruno M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Defazio A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Parente M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Geras KJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Katsnelson J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Chandarana H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhang Z",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Drozdzalv M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Romero A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rabbat M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Vincent P",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Pinkerton J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wang D",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Yakubova N",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Owens E",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zitnick CL",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Recht MP",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sodickson DK",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lui YW",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Lui YW",
+  "title": "fastMRI: A Publicly Available Raw k-Space and DICOM Dataset of Knee Images for Accelerated MR Image Reconstruction Using Machine Learning.",
+  "sorttitle": "fastmri a publicly available raw k space and dicom dataset of knee images for accelerated mr image reconstruction using machine learning",
+  "volume": "2",
+  "issue": "1",
+  "pages": "e190007",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "101746556",
+  "issn": "",
+  "essn": "2638-6100",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed",
+  "pubstatus": "3",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "32076662"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC6996599"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC6996599;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1148/ryai.2020190007"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2019/02/28 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2019/07/24 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2019/08/29 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2020/02/21 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2020/02/23 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2020/02/23 06:01"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2020/01/29 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 19,
+  "fulljournalname": "Radiology. Artificial intelligence",
+  "elocationid": "doi: 10.1148/ryai.2020190007",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2020/01/29 00:00",
+  "sortfirstauthor": "Knoll F",
+  "vernaculartitle": ""
+ },
+ "32755163": {
+  "uid": "32755163",
+  "pubdate": "2020 Dec",
+  "epubdate": "2020 Oct 14",
+  "source": "AJR Am J Roentgenol",
+  "authors": [
+   {
+    "name": "Recht MP",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zbontar J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sodickson DK",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Knoll F",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Yakubova N",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sriram A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Murrell T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Defazio A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rabbat M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rybak L",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kline M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ciavarra G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Alaia EF",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Samim M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Walter WR",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lin DJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lui YW",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Muckley M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Huang Z",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Johnson P",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Stern R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zitnick CL",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Zitnick CL",
+  "title": "Using Deep Learning to Accelerate Knee MRI at 3 T: Results of an Interchangeability Study.",
+  "sorttitle": "using deep learning to accelerate knee mri at 3 t results of an interchangeability study",
+  "volume": "215",
+  "issue": "6",
+  "pages": "1421-1429",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "7708173",
+  "issn": "0361-803X",
+  "essn": "1546-3141",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "32755163"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS1707476"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC8209682"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC8209682;manuscript-id: NIHMS1707476;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2214/AJR.20.23313"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2020/08/07 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2021/02/03 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2020/08/07 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2021/06/17 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 34,
+  "fulljournalname": "AJR. American journal of roentgenology",
+  "elocationid": "doi: 10.2214/AJR.20.23313",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2020/12/01 00:00",
+  "sortfirstauthor": "Recht MP",
+  "vernaculartitle": ""
+ },
+ "17969013": {
+  "uid": "17969013",
+  "pubdate": "2007 Dec",
+  "epubdate": "",
+  "source": "Magn Reson Med",
+  "authors": [
+   {
+    "name": "Lustig M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Donoho D",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Pauly JM",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Pauly JM",
+  "title": "Sparse MRI: The application of compressed sensing for rapid MR imaging.",
+  "sorttitle": "sparse mri the application of compressed sensing for rapid mr imaging",
+  "volume": "58",
+  "issue": "6",
+  "pages": "1182-95",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8505245",
+  "issn": "0740-3194",
+  "essn": "",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't",
+   "Research Support, U.S. Gov't, Non-P.H.S."
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "17969013"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/mrm.21391"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2007/10/31 09:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2008/02/20 09:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2007/10/31 09:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Magnetic resonance in medicine",
+  "elocationid": "",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2007/12/01 00:00",
+  "sortfirstauthor": "Lustig M",
+  "vernaculartitle": ""
+ },
+ "29035212": {
+  "uid": "29035212",
+  "pubdate": "2018 Feb",
+  "epubdate": "2017 Oct 13",
+  "source": "IEEE Trans Med Imaging",
+  "authors": [
+   {
+    "name": "Schlemper J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Caballero J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hajnal JV",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Price AN",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rueckert D",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Rueckert D",
+  "title": "A Deep Cascade of Convolutional Neural Networks for Dynamic MR Image Reconstruction.",
+  "sorttitle": "deep cascade of convolutional neural networks for dynamic mr image reconstruction",
+  "volume": "37",
+  "issue": "2",
+  "pages": "491-503",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8310780",
+  "issn": "0278-0062",
+  "essn": "1558-254X",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "29035212"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1109/TMI.2017.2760978"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2017/10/17 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2019/01/03 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2017/10/17 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "IEEE transactions on medical imaging",
+  "elocationid": "doi: 10.1109/TMI.2017.2760978",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2018/02/01 00:00",
+  "sortfirstauthor": "Schlemper J",
+  "vernaculartitle": ""
+ },
+ "30106719": {
+  "uid": "30106719",
+  "pubdate": "2019 Feb",
+  "epubdate": "2018 Aug 13",
+  "source": "IEEE Trans Med Imaging",
+  "authors": [
+   {
+    "name": "Aggarwal HK",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Mani MP",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Jacob M",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Jacob M",
+  "title": "MoDL: Model-Based Deep Learning Architecture for Inverse Problems.",
+  "sorttitle": "modl model based deep learning architecture for inverse problems",
+  "volume": "38",
+  "issue": "2",
+  "pages": "394-405",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8310780",
+  "issn": "0278-0062",
+  "essn": "1558-254X",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, U.S. Gov't, Non-P.H.S."
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "30106719"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS1009523"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC6760673"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC6760673;manuscript-id: NIHMS1009523;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1109/TMI.2018.2865356"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2018/08/15 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2020/01/10 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2018/08/15 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2020/02/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 45,
+  "fulljournalname": "IEEE transactions on medical imaging",
+  "elocationid": "doi: 10.1109/TMI.2018.2865356",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2019/02/01 00:00",
+  "sortfirstauthor": "Aggarwal HK",
+  "vernaculartitle": ""
+ },
+ "32506658": {
+  "uid": "32506658",
+  "pubdate": "2020 Dec",
+  "epubdate": "2020 Jun 7",
+  "source": "Magn Reson Med",
+  "authors": [
+   {
+    "name": "Knoll F",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Murrell T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sriram A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Yakubova N",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zbontar J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rabbat M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Defazio A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Muckley MJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sodickson DK",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zitnick CL",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Recht MP",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Recht MP",
+  "title": "Advancing machine learning for MR image reconstruction with an open competition: Overview of the 2019 fastMRI challenge.",
+  "sorttitle": "advancing machine learning for mr image reconstruction with an open competition overview of the 2019 fastmri challenge",
+  "volume": "84",
+  "issue": "6",
+  "pages": "3054-3070",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8505245",
+  "issn": "0740-3194",
+  "essn": "1522-2594",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "32506658"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS1602664"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC7719611"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC7719611;manuscript-id: NIHMS1602664;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/mrm.28338"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2020/01/01 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2020/04/28 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2020/04/30 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2020/06/09 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2021/05/15 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2020/06/08 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2021/12/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 55,
+  "fulljournalname": "Magnetic resonance in medicine",
+  "elocationid": "doi: 10.1002/mrm.28338",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2020/12/01 00:00",
+  "sortfirstauthor": "Knoll F",
+  "vernaculartitle": ""
+ },
+ "30716034": {
+  "uid": "30716034",
+  "pubdate": "2019 Feb 4",
+  "epubdate": "2019 Feb 4",
+  "source": "IEEE Trans Med Imaging",
+  "authors": [
+   {
+    "name": "Balakrishnan G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhao A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sabuncu MR",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Guttag J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Dalca AV",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Dalca AV",
+  "title": "VoxelMorph: A Learning Framework for Deformable Medical Image Registration.",
+  "sorttitle": "voxelmorph a learning framework for deformable medical image registration",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8310780",
+  "issn": "0278-0062",
+  "essn": "1558-254X",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed - as supplied by publisher",
+  "pubstatus": "10",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "30716034"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1109/TMI.2019.2897538"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2019/02/05 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2019/02/05 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2019/02/05 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "IEEE transactions on medical imaging",
+  "elocationid": "doi: 10.1109/TMI.2019.2897538",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2019/02/04 00:00",
+  "sortfirstauthor": "Balakrishnan G",
+  "vernaculartitle": ""
+ },
+ "32244230": {
+  "uid": "32244230",
+  "pubdate": "2020 Jul 30",
+  "epubdate": "2020 Jul 30",
+  "source": "Phys Med Biol",
+  "authors": [
+   {
+    "name": "Li T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhang M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Qi W",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Asma E",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Qi J",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Qi J",
+  "title": "Motion correction of respiratory-gated PET images using deep learning based image registration framework.",
+  "sorttitle": "motion correction of respiratory gated pet images using deep learning based image registration framework",
+  "volume": "65",
+  "issue": "15",
+  "pages": "155003",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0401220",
+  "issn": "0031-9155",
+  "essn": "1361-6560",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "3",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "32244230"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS1614188"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC7446936"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC7446936;manuscript-id: NIHMS1614188;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1088/1361-6560/ab8688"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2020/04/04 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2020/10/31 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2020/04/04 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2021/07/30 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 29,
+  "fulljournalname": "Physics in medicine and biology",
+  "elocationid": "doi: 10.1088/1361-6560/ab8688",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2020/07/30 00:00",
+  "sortfirstauthor": "Li T",
+  "vernaculartitle": ""
+ },
+ "34242163": {
+  "uid": "34242163",
+  "pubdate": "2021 Dec",
+  "epubdate": "2021 Nov 30",
+  "source": "IEEE Trans Med Imaging",
+  "authors": [
+   {
+    "name": "Kustner T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Pan J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Qi H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Cruz G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gilliam C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Blu T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Yang B",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gatidis S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Botnar R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Prieto C",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Prieto C",
+  "title": "LAPNet: Non-Rigid Registration Derived in k-Space for Magnetic Resonance Imaging.",
+  "sorttitle": "lapnet non rigid registration derived in k space for magnetic resonance imaging",
+  "volume": "40",
+  "issue": "12",
+  "pages": "3686-3697",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8310780",
+  "issn": "0278-0062",
+  "essn": "1558-254X",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "34242163"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1109/TMI.2021.3096131"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2021/07/10 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2021/12/15 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2021/07/09 17:18"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "IEEE transactions on medical imaging",
+  "elocationid": "doi: 10.1109/TMI.2021.3096131",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2021/12/01 00:00",
+  "sortfirstauthor": "Kustner T",
+  "vernaculartitle": ""
+ },
+ "38107622": {
+  "uid": "38107622",
+  "pubdate": "2022 Sep",
+  "epubdate": "2022 Sep 16",
+  "source": "Med Image Comput Comput Assist Interv",
+  "authors": [
+   {
+    "name": "Zeng T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhang J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Revilla E",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lieffrig EV",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Fang X",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lu Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Onofrey JA",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Onofrey JA",
+  "title": "Supervised Deep Learning for Head Motion Correction in PET.",
+  "sorttitle": "supervised deep learning for head motion correction in pet",
+  "volume": "13434",
+  "issue": "",
+  "pages": "194-203",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "101249582",
+  "issn": "",
+  "essn": "",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "38107622"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS1951234"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC10725740"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC10725740;manuscript-id: NIHMS1951234;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1007/978-3-031-16440-8_19"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "medline",
+    "date": "2022/09/01 00:01"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2022/09/01 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2023/12/18 05:03"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2023/12/17 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 17,
+  "fulljournalname": "Medical image computing and computer-assisted intervention : MICCAI ... International Conference on Medical Image Computing and Computer-Assisted Intervention",
+  "elocationid": "doi: 10.1007/978-3-031-16440-8_19",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2022/09/01 00:00",
+  "sortfirstauthor": "Zeng T",
+  "vernaculartitle": ""
+ },
+ "30954852": {
+  "uid": "30954852",
+  "pubdate": "2019 May",
+  "epubdate": "2019 Mar 30",
+  "source": "Med Image Anal",
+  "authors": [
+   {
+    "name": "Häggström I",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schmidtlein CR",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Campanella G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Fuchs TJ",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Fuchs TJ",
+  "title": "DeepPET: A deep encoder-decoder network for directly solving the PET image reconstruction inverse problem.",
+  "sorttitle": "deeppet a deep encoder decoder network for directly solving the pet image reconstruction inverse problem",
+  "volume": "54",
+  "issue": "",
+  "pages": "253-262",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "9713490",
+  "issn": "1361-8415",
+  "essn": "1361-8423",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "30954852"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS1029896"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC6537887"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC6537887;manuscript-id: NIHMS1029896;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1016/j.media.2019.03.013"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S1361-8415(18)30583-8"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2018/08/23 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2019/03/29 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2019/03/30 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2019/04/08 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2020/06/23 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2019/04/08 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2019/05/28 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 33,
+  "fulljournalname": "Medical image analysis",
+  "elocationid": "doi: 10.1016/j.media.2019.03.013",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2019/05/01 00:00",
+  "sortfirstauthor": "Häggström I",
+  "vernaculartitle": ""
+ },
+ "33246982": {
+  "uid": "33246982",
+  "pubdate": "2021 Jun 1",
+  "epubdate": "2020 Nov 27",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Shiyam Sundar LK",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Iommi D",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Muzik O",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Chalampalakis Z",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Klebermass EM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hienert M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rischka L",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lanzenberger R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hahn A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Pataraia E",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Traub-Weidinger T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hummel J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Beyer T",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Beyer T",
+  "title": "Conditional Generative Adversarial Networks Aided Motion Correction of Dynamic (18)F-FDG PET Brain Studies.",
+  "sorttitle": "conditional generative adversarial networks aided motion correction of dynamic 18 f fdg pet brain studies",
+  "volume": "62",
+  "issue": "6",
+  "pages": "871-879",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "33246982"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC8729870"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC8729870;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.120.248856"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.120.248856"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2020/05/02 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2020/10/07 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2020/11/29 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2021/08/27 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2020/11/28 05:30"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2021/06/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 33,
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.120.248856",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2021/06/01 00:00",
+  "sortfirstauthor": "Shiyam Sundar LK",
+  "vernaculartitle": ""
+ },
+ "28055827": {
+  "uid": "28055827",
+  "pubdate": "2017 Jan",
+  "epubdate": "",
+  "source": "IEEE Trans Med Imaging",
+  "authors": [
+   {
+    "name": "Knoll F",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Holler M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Koesters T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Otazo R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Bredies K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sodickson DK",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Sodickson DK",
+  "title": "Joint MR-PET Reconstruction Using a Multi-Channel Image Regularizer.",
+  "sorttitle": "joint mr pet reconstruction using a multi channel image regularizer",
+  "volume": "36",
+  "issue": "1",
+  "pages": "1-16",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8310780",
+  "issn": "0278-0062",
+  "essn": "1558-254X",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "28055827"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS794111"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC5218518"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC5218518;manuscript-id: NIHMS794111;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1109/TMI.2016.2564989"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2017/01/06 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2017/01/06 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2017/12/22 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2018/01/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 57,
+  "fulljournalname": "IEEE transactions on medical imaging",
+  "elocationid": "doi: 10.1109/TMI.2016.2564989",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2017/01/01 00:00",
+  "sortfirstauthor": "Knoll F",
+  "vernaculartitle": ""
+ },
+ "22080447": {
+  "uid": "22080447",
+  "pubdate": "2011 Dec",
+  "epubdate": "2011 Nov 11",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Delso G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Fürst S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Jakoby B",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ladebeck R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ganter C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Nekolla SG",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schwaiger M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ziegler SI",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Ziegler SI",
+  "title": "Performance measurements of the Siemens mMR integrated whole-body PET/MR scanner.",
+  "sorttitle": "performance measurements of the siemens mmr integrated whole body pet mr scanner",
+  "volume": "52",
+  "issue": "12",
+  "pages": "1914-22",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "22080447"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.111.092726"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.111.092726"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2011/11/15 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2011/11/15 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2012/02/01 06:00"
+   }
+  ],
+  "references": [
+   {
+    "refsource": "J Nucl Med. 2012 Mar;53(3):507",
+    "reftype": "Erratum in",
+    "pmid": "",
+    "note": ""
+   }
+  ],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.111.092726",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2011/12/01 00:00",
+  "sortfirstauthor": "Delso G",
+  "vernaculartitle": ""
+ },
+ "22570274": {
+  "uid": "22570274",
+  "pubdate": "2013 Mar 1",
+  "epubdate": "2012 May 8",
+  "source": "Magn Reson Med",
+  "authors": [
+   {
+    "name": "Maclaren J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Herbst M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Speck O",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zaitsev M",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Zaitsev M",
+  "title": "Prospective motion correction in brain imaging: a review.",
+  "sorttitle": "prospective motion correction in brain imaging a review",
+  "volume": "69",
+  "issue": "3",
+  "pages": "621-36",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8505245",
+  "issn": "0740-3194",
+  "essn": "1522-2594",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "22570274"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/mrm.24314"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2012/01/23 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2012/03/30 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2012/04/04 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2012/05/10 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2012/05/10 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2013/08/24 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Magnetic resonance in medicine",
+  "elocationid": "doi: 10.1002/mrm.24314",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2013/03/01 00:00",
+  "sortfirstauthor": "Maclaren J",
+  "vernaculartitle": ""
+ },
+ "23144848": {
+  "uid": "23144848",
+  "pubdate": "2012",
+  "epubdate": "2012 Nov 7",
+  "source": "PLoS One",
+  "authors": [
+   {
+    "name": "Maclaren J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Armstrong BS",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Barrows RT",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Danishad KA",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ernst T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Foster CL",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gumus K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Herbst M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kadashevich IY",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kusik TP",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Li Q",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lovell-Smith C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Prieto T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schulze P",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Speck O",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Stucht D",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zaitsev M",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Zaitsev M",
+  "title": "Measurement and correction of microscopic head motion during magnetic resonance imaging of the brain.",
+  "sorttitle": "measurement and correction of microscopic head motion during magnetic resonance imaging of the brain",
+  "volume": "7",
+  "issue": "11",
+  "pages": "e48088",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "101285081",
+  "issn": "",
+  "essn": "1932-6203",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "23144848"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC3492340"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC3492340;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1371/journal.pone.0048088"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "PONE-D-12-11669"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2012/04/23 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2012/09/20 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2012/11/13 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2012/11/13 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2013/04/26 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2012/11/07 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 26,
+  "fulljournalname": "PloS one",
+  "elocationid": "doi: 10.1371/journal.pone.0048088",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2012/01/01 00:00",
+  "sortfirstauthor": "Maclaren J",
+  "vernaculartitle": ""
+ },
+ "22213578": {
+  "uid": "22213578",
+  "pubdate": "2012 Aug",
+  "epubdate": "2011 Dec 28",
+  "source": "Magn Reson Med",
+  "authors": [
+   {
+    "name": "Tisdall MD",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hess AT",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Reuter M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Meintjes EM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Fischl B",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "van der Kouwe AJ",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "van der Kouwe AJ",
+  "title": "Volumetric navigators for prospective motion correction and selective reacquisition in neuroanatomical MRI.",
+  "sorttitle": "volumetric navigators for prospective motion correction and selective reacquisition in neuroanatomical mri",
+  "volume": "68",
+  "issue": "2",
+  "pages": "389-99",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8505245",
+  "issn": "0740-3194",
+  "essn": "1522-2594",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "22213578"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS322800"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC3320676"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC3320676;manuscript-id: NIHMS322800;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/mrm.23228"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2011/03/15 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2011/08/16 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2011/08/31 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2012/01/04 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2012/01/04 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2012/12/10 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2013/08/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 35,
+  "fulljournalname": "Magnetic resonance in medicine",
+  "elocationid": "doi: 10.1002/mrm.23228",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2012/08/01 00:00",
+  "sortfirstauthor": "Tisdall MD",
+  "vernaculartitle": ""
+ },
+ "32144848": {
+  "uid": "32144848",
+  "pubdate": "2020 Sep",
+  "epubdate": "2020 Mar 7",
+  "source": "J Magn Reson Imaging",
+  "authors": [
+   {
+    "name": "Slipsager JM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Glimberg SL",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Søgaard J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Paulsen RR",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Johannesen HH",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Martens PC",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Seth A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Marner L",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Henriksen OM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Olesen OV",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Højgaard L",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Højgaard L",
+  "title": "Quantifying the Financial Savings of Motion Correction in Brain MRI: A Model-Based Estimate of the Costs Arising From Patient Head Motion and Potential Savings From Implementation of Motion Correction.",
+  "sorttitle": "quantifying the financial savings of motion correction in brain mri a model based estimate of the costs arising from patient head motion and potential savings from implementation of motion correction",
+  "volume": "52",
+  "issue": "3",
+  "pages": "731-738",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "9105850",
+  "issn": "1053-1807",
+  "essn": "1522-2586",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "32144848"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/jmri.27112"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2019/07/24 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2020/02/17 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2020/02/18 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2020/03/08 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2021/05/15 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2020/03/08 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Journal of magnetic resonance imaging : JMRI",
+  "elocationid": "doi: 10.1002/jmri.27112",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2020/09/01 00:00",
+  "sortfirstauthor": "Slipsager JM",
+  "vernaculartitle": ""
+ },
+ "24790220": {
+  "uid": "24790220",
+  "pubdate": "2014 Jun 1",
+  "epubdate": "2014 May 1",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "von Schulthess GK",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Veit-Haibach P",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Veit-Haibach P",
+  "title": "Workflow Considerations in PET/MR Imaging.",
+  "sorttitle": "workflow considerations in pet mr imaging",
+  "volume": "55",
+  "issue": "Supplement 2",
+  "pages": "19S-24S",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed - as supplied by publisher",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "24790220"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.113.129239"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.113.129239"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2014/05/03 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2014/05/03 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2014/05/03 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2014/06/01 00:00",
+  "sortfirstauthor": "von Schulthess GK",
+  "vernaculartitle": ""
+ },
+ "22879079": {
+  "uid": "22879079",
+  "pubdate": "2012 Sep",
+  "epubdate": "2012 Aug 9",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Martinez-Möller A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Eiber M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Nekolla SG",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Souvatzoglou M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Drzezga A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ziegler S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Rummeny EJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Schwaiger M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Beer AJ",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Beer AJ",
+  "title": "Workflow and scan protocol considerations for integrated whole-body PET/MRI in oncology.",
+  "sorttitle": "workflow and scan protocol considerations for integrated whole body pet mri in oncology",
+  "volume": "53",
+  "issue": "9",
+  "pages": "1415-26",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "22879079"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.112.109348"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.112.109348"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2012/08/11 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2012/08/11 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2012/11/14 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.112.109348",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2012/09/01 00:00",
+  "sortfirstauthor": "Martinez-Möller A",
+  "vernaculartitle": ""
+ },
+ "18376410": {
+  "uid": "18376410",
+  "pubdate": "2008 Apr",
+  "epubdate": "2008 Mar 23",
+  "source": "Nat Med",
+  "authors": [
+   {
+    "name": "Judenhofer MS",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wehrl HF",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Newport DF",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Catana C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Siegel SB",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Becker M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Thielscher A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kneilling M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lichy MP",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Eichner M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Klingel K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Reischl G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Widmaier S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Röcken M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Nutt RE",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Machulla HJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Uludag K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Cherry SR",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Claussen CD",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Pichler BJ",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Pichler BJ",
+  "title": "Simultaneous PET-MRI: a new approach for functional and morphological imaging.",
+  "sorttitle": "simultaneous pet mri a new approach for functional and morphological imaging",
+  "volume": "14",
+  "issue": "4",
+  "pages": "459-65",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "9502015",
+  "issn": "1078-8956",
+  "essn": "1546-170X",
+  "pubtype": [
+   "Evaluation Study",
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "18376410"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1038/nm1700"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "nm1700"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2007/07/10 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2007/11/30 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2008/04/01 09:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2008/04/17 09:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2008/04/01 09:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Nature medicine",
+  "elocationid": "doi: 10.1038/nm1700",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2008/04/01 00:00",
+  "sortfirstauthor": "Judenhofer MS",
+  "vernaculartitle": ""
+ },
+ "17089851": {
+  "uid": "17089851",
+  "pubdate": "2006 Oct",
+  "epubdate": "",
+  "source": "Med Phys",
+  "authors": [
+   {
+    "name": "Keall PJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Mageras GS",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Balter JM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Emery RS",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Forster KM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Jiang SB",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kapatoes JM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Low DA",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Murphy MJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Murray BR",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Ramsey CR",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Van Herk MB",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Vedam SS",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wong JW",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Yorke E",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Yorke E",
+  "title": "The management of respiratory motion in radiation oncology report of AAPM Task Group 76.",
+  "sorttitle": "management of respiratory motion in radiation oncology report of aapm task group 76",
+  "volume": "33",
+  "issue": "10",
+  "pages": "3874-900",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0425746",
+  "issn": "0094-2405",
+  "essn": "",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "17089851"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1118/1.2349696"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2006/11/09 09:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2006/12/09 09:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2006/11/09 09:00"
+   }
+  ],
+  "references": [
+   {
+    "refsource": "Med Phys. 2009 Dec;36(12):5721-2. doi: 10.1118/1.3260838.",
+    "reftype": "Comment in",
+    "pmid": 20095285,
+    "note": ""
+   }
+  ],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Medical physics",
+  "elocationid": "",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2006/10/01 00:00",
+  "sortfirstauthor": "Keall PJ",
+  "vernaculartitle": ""
+ },
+ "25630632": {
+  "uid": "25630632",
+  "pubdate": "2015 Oct",
+  "epubdate": "2015 Jan 28",
+  "source": "J Magn Reson Imaging",
+  "authors": [
+   {
+    "name": "Zaitsev M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Maclaren J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Herbst M",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Herbst M",
+  "title": "Motion artifacts in MRI: A complex problem with many partial solutions.",
+  "sorttitle": "motion artifacts in mri a complex problem with many partial solutions",
+  "volume": "42",
+  "issue": "4",
+  "pages": "887-901",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "9105850",
+  "issn": "1053-1807",
+  "essn": "1522-2586",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't",
+   "Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "25630632"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS651865"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC4517972"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC4517972;manuscript-id: NIHMS651865;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/jmri.24850"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2014/10/06 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2014/12/22 00:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2015/01/30 06:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2015/01/30 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2016/06/12 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2016/10/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 123,
+  "fulljournalname": "Journal of magnetic resonance imaging : JMRI",
+  "elocationid": "doi: 10.1002/jmri.24850",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2015/10/01 00:00",
+  "sortfirstauthor": "Zaitsev M",
+  "vernaculartitle": ""
+ },
+ "34096095": {
+  "uid": "34096095",
+  "pubdate": "2021 Oct",
+  "epubdate": "2021 Jun 6",
+  "source": "Magn Reson Med",
+  "authors": [
+   {
+    "name": "Qi H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hajhosseiny R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Cruz G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kuestner T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kunze K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Neji R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Botnar R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Prieto C",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Prieto C",
+  "title": "End-to-end deep learning nonrigid motion-corrected reconstruction for highly accelerated free-breathing coronary MRA.",
+  "sorttitle": "end to end deep learning nonrigid motion corrected reconstruction for highly accelerated free breathing coronary mra",
+  "volume": "86",
+  "issue": "4",
+  "pages": "1983-1996",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8505245",
+  "issn": "0740-3194",
+  "essn": "1522-2594",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "34096095"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/mrm.28851"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "revised",
+    "date": "2021/03/22 00:00"
+   },
+   {
+    "pubstatus": "received",
+    "date": "2021/01/20 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2021/04/29 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2021/06/08 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2021/08/03 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2021/06/07 06:25"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Magnetic resonance in medicine",
+  "elocationid": "doi: 10.1002/mrm.28851",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2021/10/01 00:00",
+  "sortfirstauthor": "Qi H",
+  "vernaculartitle": ""
+ },
+ "35344592": {
+  "uid": "35344592",
+  "pubdate": "2022 Aug",
+  "epubdate": "2022 Mar 28",
+  "source": "Magn Reson Med",
+  "authors": [
+   {
+    "name": "Chen S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Fraum TJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Eldeniz C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Mhlanga J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gan W",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Vahle T",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Krishnamurthy UB",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Faul D",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gach HM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Binkley MM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kamilov US",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Laforest R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "An H",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "An H",
+  "title": "MR-assisted PET respiratory motion correction using deep-learning based short-scan motion fields.",
+  "sorttitle": "mr assisted pet respiratory motion correction using deep learning based short scan motion fields",
+  "volume": "88",
+  "issue": "2",
+  "pages": "676-690",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "8505245",
+  "issn": "0740-3194",
+  "essn": "1522-2594",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "35344592"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS2023667"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC11459372"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC11459372;manuscript-id: NIHMS2023667;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1002/mrm.29233"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "revised",
+    "date": "2022/02/03 00:00"
+   },
+   {
+    "pubstatus": "received",
+    "date": "2021/09/30 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2022/02/23 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2022/03/29 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2022/06/24 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2022/03/28 17:10"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2024/10/08 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 48,
+  "fulljournalname": "Magnetic resonance in medicine",
+  "elocationid": "doi: 10.1002/mrm.29233",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2022/08/01 00:00",
+  "sortfirstauthor": "Chen S",
+  "vernaculartitle": ""
+ },
+ "29371404": {
+  "uid": "29371404",
+  "pubdate": "2018 Sep",
+  "epubdate": "2018 Jan 25",
+  "source": "J Nucl Med",
+  "authors": [
+   {
+    "name": "Fuin N",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Catalano OA",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Scipioni M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Canjels LPW",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Izquierdo-Garcia D",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Pedemonte S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Catana C",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Catana C",
+  "title": "Concurrent Respiratory Motion Correction of Abdominal PET and Dynamic Contrast-Enhanced-MRI Using a Compressed Sensing Approach.",
+  "sorttitle": "concurrent respiratory motion correction of abdominal pet and dynamic contrast enhanced mri using a compressed sensing approach",
+  "volume": "59",
+  "issue": "9",
+  "pages": "1474-1479",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0217410",
+  "issn": "0161-5505",
+  "essn": "1535-5667",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "29371404"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC6126447"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC6126447;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2967/jnumed.117.203943"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "jnumed.117.203943"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2017/10/18 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2018/01/15 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2018/01/27 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2019/07/10 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2018/01/27 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2019/03/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 33,
+  "fulljournalname": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+  "elocationid": "doi: 10.2967/jnumed.117.203943",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2018/09/01 00:00",
+  "sortfirstauthor": "Fuin N",
+  "vernaculartitle": ""
+ },
+ "42458316": {
+  "uid": "42458316",
+  "pubdate": "2026 Jul 15",
+  "epubdate": "2026 Jul 15",
+  "source": "BMC Med Imaging",
+  "authors": [
+   {
+    "name": "Ding J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Yang Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wang Z",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wang H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Qi N",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhou Z",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Chen X",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "You Z",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Xi C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Qian Z",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hu L",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Yuan J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhao J",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Zhao J",
+  "title": "Deep progressive learning reconstruction for fast and low-dose whole-body PET scans in an integrated PET/MR system.",
+  "sorttitle": "deep progressive learning reconstruction for fast and low dose whole body pet scans in an integrated pet mr system",
+  "volume": "26",
+  "issue": "1",
+  "pages": "",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "100968553",
+  "issn": "",
+  "essn": "1471-2342",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "3",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "42458316"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC13651066"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC13651066;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1186/s12880-026-02568-w"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "10.1186/s12880-026-02568-w"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2025/11/25 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2026/07/03 00:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2026/10/09 05:30"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2026/07/16 00:35"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2026/07/15 23:55"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2026/07/15 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 23,
+  "fulljournalname": "BMC medical imaging",
+  "elocationid": "doi: 10.1186/s12880-026-02568-w",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2026/07/15 00:00",
+  "sortfirstauthor": "Ding J",
+  "vernaculartitle": ""
+ },
+ "37467726": {
+  "uid": "37467726",
+  "pubdate": "2023 Jul 18",
+  "epubdate": "",
+  "source": "Cell Rep Med",
+  "authors": [
+   {
+    "name": "Liao S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Mo Z",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zeng M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wu J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gu Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Li G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Quan G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Lv Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Liu L",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Yang C",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wang X",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Huang X",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhang Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Cao W",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Dong Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Wei Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhou Q",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Xiao Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhan Y",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zhou XS",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Shi F",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Shen D",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Shen D",
+  "title": "Fast and low-dose medical imaging generation empowered by hybrid deep-learning and iterative reconstruction.",
+  "sorttitle": "fast and low dose medical imaging generation empowered by hybrid deep learning and iterative reconstruction",
+  "volume": "4",
+  "issue": "7",
+  "pages": "101119",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "101766894",
+  "issn": "",
+  "essn": "2666-3791",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "37467726"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC10394257"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC10394257;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1016/j.xcrm.2023.101119"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S2666-3791(23)00247-1"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2022/10/23 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2023/05/16 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2023/06/19 00:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2023/07/21 06:43"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2023/07/20 01:06"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2023/07/19 18:16"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2023/07/18 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 65,
+  "fulljournalname": "Cell reports. Medicine",
+  "elocationid": "doi: 10.1016/j.xcrm.2023.101119",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2023/07/18 00:00",
+  "sortfirstauthor": "Liao S",
+  "vernaculartitle": ""
+ },
+ "30526350": {
+  "uid": "30526350",
+  "pubdate": "2019 Mar",
+  "epubdate": "2018 Dec 11",
+  "source": "Radiology",
+  "authors": [
+   {
+    "name": "Chen KT",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Gong E",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "de Carvalho Macruz FB",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Xu J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Boumis A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Khalighi M",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Poston KL",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Sha SJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Greicius MD",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Mormino E",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Pauly JM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Srinivas S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Zaharchuk G",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Zaharchuk G",
+  "title": "Ultra-Low-Dose (18)F-Florbetaben Amyloid PET Imaging Using Deep Learning with Multi-Contrast MRI Inputs.",
+  "sorttitle": "ultra low dose 18 f florbetaben amyloid pet imaging using deep learning with multi contrast mri inputs",
+  "volume": "290",
+  "issue": "3",
+  "pages": "649-656",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0401260",
+  "issn": "0033-8419",
+  "essn": "1527-1315",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "30526350"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC6394782"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC6394782;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1148/radiol.2018180940"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "pubmed",
+    "date": "2018/12/12 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2019/12/31 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2018/12/12 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2020/03/01 00:00"
+   }
+  ],
+  "references": [
+   {
+    "refsource": "Radiology. 2019 Mar;290(3):657-658. doi: 10.1148/radiol.2018182573.",
+    "reftype": "Comment in",
+    "pmid": 30526357,
+    "note": ""
+   },
+   {
+    "refsource": "Radiology. 2020 Sep;296(3):E195. doi: 10.1148/radiol.2020202527.",
+    "reftype": "Erratum in",
+    "pmid": 32804601,
+    "note": ""
+   }
+  ],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 29,
+  "fulljournalname": "Radiology",
+  "elocationid": "doi: 10.1148/radiol.2018180940",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2019/03/01 00:00",
+  "sortfirstauthor": "Chen KT",
+  "vernaculartitle": ""
+ },
+ "33509370": {
+  "uid": "33509370",
+  "pubdate": "2021 Mar",
+  "epubdate": "2020 Nov 11",
+  "source": "Semin Nucl Med",
+  "authors": [
+   {
+    "name": "Zaharchuk G",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Davidzon G",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Davidzon G",
+  "title": "Artificial Intelligence for Optimization and Interpretation of PET/CT and PET/MR Images.",
+  "sorttitle": "artificial intelligence for optimization and interpretation of pet ct and pet mr images",
+  "volume": "51",
+  "issue": "2",
+  "pages": "134-142",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "1264464",
+  "issn": "0001-2998",
+  "essn": "1558-4623",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "33509370"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1053/j.semnuclmed.2020.10.001"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "S0001-2998(20)30111-2"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "entrez",
+    "date": "2021/01/29 05:39"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2021/01/30 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2021/12/01 06:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "Seminars in nuclear medicine",
+  "elocationid": "doi: 10.1053/j.semnuclmed.2020.10.001",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2021/03/01 00:00",
+  "sortfirstauthor": "Zaharchuk G",
+  "vernaculartitle": ""
+ },
+ "31254036": {
+  "uid": "31254036",
+  "pubdate": "2019 Dec",
+  "epubdate": "2019 Jun 29",
+  "source": "Eur J Nucl Med Mol Imaging",
+  "authors": [
+   {
+    "name": "Zaharchuk G",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Zaharchuk G",
+  "title": "Next generation research applications for hybrid PET/MR and PET/CT imaging using deep learning.",
+  "sorttitle": "next generation research applications for hybrid pet mr and pet ct imaging using deep learning",
+  "volume": "46",
+  "issue": "13",
+  "pages": "2700-2707",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "101140988",
+  "issn": "1619-7070",
+  "essn": "1619-7089",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "31254036"
+   },
+   {
+    "idtype": "mid",
+    "idtypen": 8,
+    "value": "NIHMS1533141"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC6881542"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC6881542;manuscript-id: NIHMS1533141;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1007/s00259-019-04374-9"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "10.1007/s00259-019-04374-9"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2019/05/15 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2019/05/23 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2019/06/30 06:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2020/09/24 06:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2019/06/30 06:00"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2020/12/01 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 36,
+  "fulljournalname": "European journal of nuclear medicine and molecular imaging",
+  "elocationid": "doi: 10.1007/s00259-019-04374-9",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2019/12/01 00:00",
+  "sortfirstauthor": "Zaharchuk G",
+  "vernaculartitle": ""
+ },
+ "41058739": {
+  "uid": "41058739",
+  "pubdate": "2025 Sep",
+  "epubdate": "2025 Aug 23",
+  "source": "Radiol Adv",
+  "authors": [
+   {
+    "name": "Lyo SK",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Mohan S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hoch MJ",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Patel VP",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Kurtz RM",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hassankhani A",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Hassankhani A",
+  "title": "Deep learning MRI halves scan time and preserves image quality across routine neuroradiologic examinations.",
+  "sorttitle": "deep learning mri halves scan time and preserves image quality across routine neuroradiologic examinations",
+  "volume": "2",
+  "issue": "5",
+  "pages": "umaf029",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "9918840888906676",
+  "issn": "",
+  "essn": "2976-9337",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "recordstatus": "PubMed",
+  "pubstatus": "258",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "41058739"
+   },
+   {
+    "idtype": "pmc",
+    "idtypen": 8,
+    "value": "PMC12483150"
+   },
+   {
+    "idtype": "pmcid",
+    "idtypen": 5,
+    "value": "pmc-id: PMC12483150;"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1093/radadv/umaf029"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "umaf029"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2025/06/04 00:00"
+   },
+   {
+    "pubstatus": "revised",
+    "date": "2025/08/05 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2025/08/15 00:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2025/10/08 06:30"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2025/10/08 06:29"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2025/10/08 05:25"
+   },
+   {
+    "pubstatus": "pmc-release",
+    "date": "2025/08/23 00:00"
+   }
+  ],
+  "references": [],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": 31,
+  "fulljournalname": "Radiology advances",
+  "elocationid": "doi: 10.1093/radadv/umaf029",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2025/08/23 00:00",
+  "sortfirstauthor": "Lyo SK",
+  "vernaculartitle": ""
+ },
+ "39016450": {
+  "uid": "39016450",
+  "pubdate": "2024 Sep",
+  "epubdate": "2024 Jun 5",
+  "source": "AJR Am J Roentgenol",
+  "authors": [
+   {
+    "name": "Singnurkar A",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Poon R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Metser U",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Metser U",
+  "title": "Head-to-Head Comparison of the Diagnostic Performance of FDG PET/CT and FDG PET/MRI in Patients With Cancer: A Systematic Review and Meta-Analysis.",
+  "sorttitle": "head to head comparison of the diagnostic performance of fdg pet ct and fdg pet mri in patients with cancer a systematic review and meta analysis",
+  "volume": "223",
+  "issue": "3",
+  "pages": "e2431519",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "7708173",
+  "issn": "0361-803X",
+  "essn": "1546-3141",
+  "pubtype": [
+   "Comparative Study",
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "256",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "39016450"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.2214/AJR.24.31519"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "medline",
+    "date": "2024/10/04 18:59"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2024/07/17 12:43"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2024/07/17 08:13"
+   }
+  ],
+  "references": [
+   {
+    "refsource": "AJR Am J Roentgenol. 2024 Sep;223(3):e2431823. doi: 10.2214/AJR.24.31823.",
+    "reftype": "Comment in",
+    "pmid": 39082855,
+    "note": ""
+   }
+  ],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "AJR. American journal of roentgenology",
+  "elocationid": "doi: 10.2214/AJR.24.31519",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2024/09/01 00:00",
+  "sortfirstauthor": "Singnurkar A",
+  "vernaculartitle": ""
+ },
+ "18513176": {
+  "uid": "18513176",
+  "pubdate": "2008 Jun 2",
+  "epubdate": "",
+  "source": "Med J Aust",
+  "authors": [
+   {
+    "name": "Cretikos MA",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Bellomo R",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Hillman K",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Chen J",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Finfer S",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Flabouris A",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ],
+  "lastauthor": "Flabouris A",
+  "title": "Respiratory rate: the neglected vital sign.",
+  "sorttitle": "respiratory rate the neglected vital sign",
+  "volume": "188",
+  "issue": "11",
+  "pages": "657-9",
+  "lang": [
+   "eng"
+  ],
+  "nlmuniqueid": "0400714",
+  "issn": "0025-729X",
+  "essn": "",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "recordstatus": "PubMed - indexed for MEDLINE",
+  "pubstatus": "4",
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "18513176"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.5694/j.1326-5377.2008.tb01825.x"
+   },
+   {
+    "idtype": "pii",
+    "idtypen": 4,
+    "value": "cre11027_fm"
+   }
+  ],
+  "history": [
+   {
+    "pubstatus": "received",
+    "date": "2007/09/07 00:00"
+   },
+   {
+    "pubstatus": "accepted",
+    "date": "2007/12/02 00:00"
+   },
+   {
+    "pubstatus": "pubmed",
+    "date": "2008/06/03 09:00"
+   },
+   {
+    "pubstatus": "medline",
+    "date": "2008/07/30 09:00"
+   },
+   {
+    "pubstatus": "entrez",
+    "date": "2008/06/03 09:00"
+   }
+  ],
+  "references": [
+   {
+    "refsource": "Med J Aust. 2008 Jun 2;188(11):630-1. doi: 10.5694/j.1326-5377.2008.tb01818.x.",
+    "reftype": "Comment in",
+    "pmid": 18513169,
+    "note": ""
+   },
+   {
+    "refsource": "Med J Aust. 2008 Nov 3;189(9):531. doi: 10.5694/j.1326-5377.2008.tb02163.x.",
+    "reftype": "Comment in",
+    "pmid": 18976205,
+    "note": ""
+   },
+   {
+    "refsource": "Med J Aust. 2008 Nov 3;189(9):531-2. doi: 10.5694/j.1326-5377.2008.tb02164.x.",
+    "reftype": "Comment in",
+    "pmid": 19051386,
+    "note": ""
+   },
+   {
+    "refsource": "Med J Aust. 2008 Nov 3;189(9):532. doi: 10.5694/j.1326-5377.2008.tb02165.x.",
+    "reftype": "Comment in",
+    "pmid": 19051387,
+    "note": ""
+   }
+  ],
+  "attributes": [
+   "Has Abstract"
+  ],
+  "pmcrefcount": "",
+  "fulljournalname": "The Medical journal of Australia",
+  "elocationid": "",
+  "doctype": "citation",
+  "srccontriblist": [],
+  "booktitle": "",
+  "medium": "",
+  "edition": "",
+  "publisherlocation": "",
+  "publishername": "",
+  "srcdate": "",
+  "reportnumber": "",
+  "availablefromurl": "",
+  "locationlabel": "",
+  "doccontriblist": [],
+  "docdate": "",
+  "bookname": "",
+  "chapter": "",
+  "sortpubdate": "2008/06/02 00:00",
+  "sortfirstauthor": "Cretikos MA",
+  "vernaculartitle": ""
+ }
+}
