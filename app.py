@@ -1,3 +1,6 @@
+import io
+import zipfile
+from docx import Document
 import time
 import numpy as np
 import pandas as pd
@@ -267,10 +270,32 @@ with c_cta:
         "https://www.linkedin.com/in/simipaxlealjaiwant",
         use_container_width=True,
     )
-    st.download_button(
-        "↗️ References",
-        data=telemetry_df.to_csv(index=False).encode("utf-8"),
-        file_name="NCISRT_2026_PET_MRI_Telemetry.csv",
-        mime="text/csv",
-        use_container_width=True,
-    )
+    
+txt_files = {"batch1.txt": "Reference 1 content", "batch2.txt": "Reference 2 content"}
+
+if st.button("Prepare Reference Package"):
+  # 1. Generate the Word document
+  doc = Document()
+  doc.add_heading("Project Report", level=1)
+  doc.add_heading("Reference", level=1)
+  for filename in txt_files.keys():
+    doc.add_paragraph(f"Attached in archive: {filename}", style="List Bullet")
+
+  doc_buffer = io.BytesIO()
+  doc.save(doc_buffer)
+  doc_buffer.seek(0)
+
+  # 2. Bundle Word doc + .txt files into a ZIP
+  zip_buffer = io.BytesIO()
+  with zipfile.ZipFile(zip_buffer, "w", zipfile.ZIP_DEFLATED) as zf:
+    zf.writestr("generated_report.docx", doc_buffer.getvalue())
+    for filename, content in txt_files.items():
+      zf.writestr(f"Reference/{filename}", content)
+  zip_buffer.seek(0)
+
+  st.download_button(
+      label="Download Report & References (.zip)",
+      data=zip_buffer,
+      file_name="report_with_references.zip",
+      mime="application/zip",
+  )
