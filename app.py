@@ -269,7 +269,7 @@ with c_cta:
     )
     st.link_button(
         "📌 Reference",
-        "reference.docx",
+        "https://github.com/SPJITRad/pet-mri-motion-simn/blob/main/reference.docx",
         use_container_width=True,
     )
     
