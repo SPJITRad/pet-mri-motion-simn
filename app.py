@@ -264,6 +264,6 @@ with c_cta:
     )
     st.link_button(
         "🔗 Connect on LinkedIn",
-        "https://linkedin.com",
+        "https://www.linkedin.com/in/simipaxlealjaiwant",
         use_container_width=True,
     )
